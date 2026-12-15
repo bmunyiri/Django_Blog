@@ -1,0 +1,13 @@
+{% extends "blog_1/base.html" %}
+
+{% block content %}
+{% for post in posts %}
+<article class="post-entry">
+    <h2><a href="#">{{ post.title }}</a></h2>
+    <p class="post-meta">By <strong>{{ post.author }}</strong></p>
+    <p class="post-body">{{ post.body }}</p>
+</article>
+{% empty %}
+<p class="no-posts">No blog posts have been published yet.</p>
+{% endfor %}
+{% endblock content %}
