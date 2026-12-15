@@ -9,26 +9,26 @@ A clean, modular blog application built from scratch with Django. It features a 
 
 ## Overview
 
-**Django Blog** is a solo-built content publishing application designed to demonstrate clean Django architecture and best practices. Authors and administrators can create, edit, and manage posts through the Django Admin interface, while readers get a distraction-free, responsive homepage and dedicated post detail views.
+**Django Blog** is a solo-built content publishing application that demonstrates clean Django architecture and best practices. Authors and administrators can create, edit, and manage posts through the Django Admin interface, while readers get a distraction-free, responsive homepage and dedicated post detail views.
 
 ## Key Features
 
 - **Full Post Lifecycle via Django Admin:** Create, edit, and delete blog posts with author attribution and structured metadata.
 - **Clean URL Routing with `get_absolute_url`:** Canonical URLs are resolved dynamically using Django's `reverse()` pattern via `get_absolute_url()` on the model—avoiding hardcoded links in templates.
-- **Custom Frontend & Static Asset Pipeline:** Modular templates (`base.html`, `home.html`) with dedicated static CSS organization (`static/blog_1/css/styles.css`).
+- **Custom Frontend & Static Asset Pipeline:** Modular templates (`base.html`, `home.html`) with dedicated static CSS organisation (`static/blog_1/css/styles.css`).
 - **User & Author Management:** Integrated Django authentication and user administration supporting multiple authors.
-- **Automated Test Suite:** Model, view, and URL routing tests included to verify core application behavior.
+- **Automated Test Suite:** Model, view, and URL routing tests included to verify core application behaviour.
 - **Environment Configuration:** Sensitive settings managed via environment variables (`.env`).
 
 ## Screenshots
 
 | Blog Homepage & Post Detail | Django Admin — Posts |
 | :---: | :---: |
-| ![Homepage](docs/screenshots/homepage.png) | ![Admin Posts](docs/screenshots/admin-posts.png) |
+| ![Homepage](screenshots/homepage.png) | ![Admin Posts](screenshots/blog_1_blogs_page.png) |
 
 | Django Admin — User Management | Project Structure |
 | :---: | :---: |
-| ![Admin Users](docs/screenshots/admin-users.png) | ![VS Code](docs/screenshots/vscode.png) |
+| ![Admin Users](screenshots/blog_1_users_as_authors.png) | ![VS Code](screenshots/file_structure.png) |
 
 ## Tech Stack
 
@@ -132,7 +132,7 @@ python manage.py test
 
 ## License
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License — see the [license](https://github.com/bmunyiri/Django_Blog/blob/main/license) file for details.
 
 ## Contact
 
