@@ -9,7 +9,12 @@ A clean, modular blog application built from scratch with Django. It features a 
 
 ## Overview
 
-**Django Blog** is a solo-built content publishing application that demonstrates clean Django architecture and best practices. Authors and administrators can create, edit, and manage posts through the Django Admin interface, while readers get a distraction-free, responsive homepage and dedicated post detail views.
+**Django Blog** is a solo-built content publishing application that demonstrates clean Django architecture and best practices. Authors and administrators can create, edit, and manage posts through the Django Admin interface, while readers get a distraction-free, responsive homepage and dedicated post detail views. We now have two types of pages: a homepage that lists all blog posts and a detail page for each blog post containing its primary key in the URL. One can create, edit, or delete content using the Django admin, which can display a list of all posts on the homepage and individual pages for each post. Looked at static files for the first time and added some styling with CSS. We also learned about the best practice of using get_absolute_url in our templates and made substantial progress on our test suite.
+Implemented tests to check that:
+• expected URLs exist and return a 200 status code
+• URL names work and return a 200 status code
+• the correct template name is used
+• the correct template content is outputted
 
 ## Key Features
 
@@ -30,7 +35,7 @@ A clean, modular blog application built from scratch with Django. It features a 
 | :---: | :---: |
 | ![Admin Users](screenshots/blog_1_users_as_authors.png) | ![VS Code](screenshots/file_structure.png) |
 
-| Django Admin — User Management | Project Structure |
+| Django Primary Key — Single Post | Project Test |
 | :---: | :---: |
 | ![Single Post](screenshots/get_single_post.png) | ![VS Code](screenshots/test2.png) |
 
