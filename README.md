@@ -24,7 +24,7 @@ A clean, modular blog application built from scratch with Django. It features a 
 
 | Blog Homepage & Post Detail | Django Admin — Posts |
 | :---: | :---: |
-| ![Homepage](screenshots/homepage.png) | ![Admin Posts](screenshots/blog_1_blogs_page.png) |
+| ![Homepage](screenshots/blog_1_home_page.png) | ![Admin Posts](screenshots/blog_1_blogs_page.png) |
 
 | Django Admin — User Management | Project Structure |
 | :---: | :---: |
