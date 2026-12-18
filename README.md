@@ -30,6 +30,10 @@ A clean, modular blog application built from scratch with Django. It features a 
 | :---: | :---: |
 | ![Admin Users](screenshots/blog_1_users_as_authors.png) | ![VS Code](screenshots/file_structure.png) |
 
+| Django Admin — User Management | Project Structure |
+| :---: | :---: |
+| ![Single Post](screenshots/get_single_post.png) | ![VS Code](screenshots/test2.png) |
+
 ## Tech Stack
 
 - **Framework:** Django (Python)
