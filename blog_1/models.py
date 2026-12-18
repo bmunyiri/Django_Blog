@@ -1,5 +1,5 @@
 from django.db import models
-from django.contrib import admin
+from django.urls import reverse
 
 # Create your models here.
 class Post(models.Model):
@@ -15,3 +15,7 @@ class Post(models.Model):
     def __str__(self):
         full_name = self.author.get_full_name() or self.author.username
         return f"{self.title} by {full_name} - {self.body[:50]}..."
+
+
+    def get_absolute_url(self):
+        return reverse("post_detail", kwargs={"pk": self.pk})
