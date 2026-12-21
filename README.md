@@ -43,9 +43,9 @@ Implemented tests to check that:
 | :---: | :---: |
 | ![Edit Post](screenshots/Blog_Page_with_Edit_Button.png) | ![Delete Post](screenshots/Blog_Delete_Post.png) |
 
-| Django  — Edit Button | - |
+| Django  — New Post Button | - |
 | :---: | :---: |
-| ![New Button](screenshots/Homepage_with_New_Button.png) | ![-](screenshots/.png) |
+| ![New Post Button](screenshots/Homepage_with_New_Button.png) | ![-](screenshots/.png) |
 
 ## Tech Stack
 
