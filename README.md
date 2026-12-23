@@ -43,9 +43,18 @@ Implemented tests to check that:
 | :---: | :---: |
 | ![Edit Post](screenshots/Blog_Page_with_Edit_Button.png) | ![Delete Post](screenshots/Blog_Delete_Post.png) |
 
-| Django  — New Post Button | - |
+| Django  — New Post Button | Login Page |
 | :---: | :---: |
-| ![New Post Button](screenshots/Homepage_with_New_Button.png) | ![-](screenshots/.png) |
+| ![New Post Button](screenshots/Homepage_with_New_Button.png) | ![ogin Page](screenshots/loggin_page.png) |
+
+| Django  — User is Logged In | Login Page |
+| :---: | :---: |
+| ![User is Logged In ](screenshots/user_is_logged.png) | ![ogin Page](screenshots/loggin_page.png) |
+
+| Django  — Sign-Up Page | - |
+| :---: | :---: |
+| ![SignUp Page ](screenshots/signup_page.png) | ![](screenshots/.png) |
+
 
 ## Tech Stack
 
